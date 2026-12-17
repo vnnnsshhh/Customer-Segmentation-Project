@@ -1,0 +1,5 @@
+Segment,Customers,Avg_Age,Avg_Income,Avg_Annual_Spend,Avg_Purchases,Avg_Recency,Avg_Order_Value,Avg_Web_Visits
+Regular Customers,212,37.7,60824.4,517.8,8.2,18.1,65.4,14.6
+Budget-Conscious Customers,182,38.1,35562.3,184.0,3.5,27.7,46.3,7.8
+High-Value Customers,126,38.1,103756.4,1141.9,12.8,10.2,104.7,21.9
+At-Risk Customers,80,37.8,52118.0,234.7,3.3,95.2,55.0,3.6
